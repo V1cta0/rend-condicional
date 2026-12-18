@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: #f3f5f7;
+  color: #1c2530;
+}
+.pagina { max-width: 720px; margin: 0 auto; padding: 24px 20px; }
+.titulo { font-size: 1.6rem; color: #1b5e8c; }
+.cartao { background: #fff; border: 1px solid #d7dde3; border-radius: 10px; padding: 16px 20px; margin-bottom: 20px; }
+.secao { margin-top: 0; font-size: 1.15rem; border-bottom: 2px solid #e3e8ed; padding-bottom: 6px; }
+.coluna { margin-top: 12px; }
+.coluna h3 { margin: 0 0 4px; font-size: 1rem; color: #4a5865; }
+button { padding: 6px 14px; border-radius: 6px; border: 1px solid #1b5e8c; background: #1b5e8c; color: #fff; cursor: pointer; }
+button.alternar { background: #fff; color: #1b5e8c; margin-bottom: 12px; }
